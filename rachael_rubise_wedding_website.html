@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rachael &amp; Rubise — Save The Date | February 13, 2027</title>
+
+  <!-- Google Fonts: Pinyon Script, Cormorant Garamond, and Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            backdrop: '#EFECE6',
+            parchment: '#F5F2EB',
+            parchmentLight: '#FAF8F3',
+            parchmentDark: '#E8E3D7',
+            navyDeep: '#13213C',
+            inkPrimary: '#1D273B',
+            inkMuted: '#5A616E',
+            goldSwatch: '#D4AF37',
+            burntOrange: '#B8522A',
+          },
+          fontFamily: {
+            script: ['"Pinyon Script"', 'cursive'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Montserrat"', 'sans-serif'],
+          },
+          boxShadow: {
+            invitation: '0 28px 65px -15px rgba(19, 33, 60, 0.22), 0 0 1px 1px rgba(19, 33, 60, 0.06)',
+            cardSubtle: '0 10px 28px -8px rgba(19, 33, 60, 0.08)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #EFECE6;
+      background-image:
+        radial-gradient(at 15% 12%, rgba(255, 255, 255, 0.85) 0px, transparent 55%),
+        radial-gradient(at 85% 88%, rgba(212, 206, 195, 0.5) 0px, transparent 55%);
+      color: #1D273B;
+      font-family: 'Montserrat', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .parchment-surface {
+      background-color: #F5F2EB;
+      background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.8) 0%, rgba(245, 242, 235, 0.25) 65%),
+        radial-gradient(ellipse at 18% 48%, rgba(226, 179, 186, 0.07) 0%, transparent 55%),
+        radial-gradient(ellipse at 82% 72%, rgba(110, 127, 107, 0.07) 0%, transparent 55%);
+    }
+
+    /* Cinematic Ken Burns Slow Motion Loop for Hero Background Photography */
+    @keyframes kenBurnsLoop {
+      0% {
+        transform: scale(1.03) translate3d(0%, 0%, 0);
+      }
+      50% {
+        transform: scale(1.11) translate3d(-1.4%, -1.2%, 0);
+      }
+      100% {
+        transform: scale(1.03) translate3d(0%, 0%, 0);
+      }
+    }
+
+    @keyframes floralSwayLeft {
+      0%, 100% { transform: rotate(0deg) translateY(0px); }
+      50% { transform: rotate(1.8deg) translateY(3px); }
+    }
+
+    @keyframes floralSwayRight {
+      0%, 100% { transform: rotate(0deg) translateY(0px); }
+      50% { transform: rotate(-1.8deg) translateY(3px); }
+    }
+
+    @keyframes sunRayPulse {
+      0%, 100% { opacity: 0.35; transform: scale(1); }
+      50% { opacity: 0.62; transform: scale(1.06); }
+    }
+
+    .hero-ken-burns {
+      animation: kenBurnsLoop 22s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    .sway-left {
+      transform-origin: top left;
+      animation: floralSwayLeft 7.5s ease-in-out infinite;
+    }
+
+    .sway-right {
+      transform-origin: top right;
+      animation: floralSwayRight 8.5s ease-in-out infinite;
+    }
+
+    .sun-shimmer {
+      animation: sunRayPulse 9s ease-in-out infinite;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #EFECE6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B8B2A6;
+      border-radius: 9999px;
+    }
+
+    /* Smooth accordion transition */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.35s ease;
+    }
+    .accordion-content.open {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+
+    /* Custom Radio Styling */
+    .custom-radio {
+      appearance: none;
+      -webkit-appearance: none;
+      width: 15px;
+      height: 15px;
+      border: 1.25px solid #8A857C;
+      border-radius: 50%;
+      display: inline-grid;
+      place-content: center;
+      background-color: transparent;
+      transition: all 0.2s ease;
+      cursor: pointer;
+    }
+    .custom-radio::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      transform: scale(0);
+      transition: 0.15s transform ease-in-out;
+      background-color: #13213C;
+    }
+    .custom-radio:checked {
+      border-color: #13213C;
+    }
+    .custom-radio:checked::before {
+      transform: scale(1);
+    }
+
+    /* Envelope crease & paper elevation */
+    .stationery-card {
+      background: linear-gradient(180deg, #FAF8F4 0%, #F3EFE6 100%);
+      box-shadow: 0 12px 35px -10px rgba(19, 33, 60, 0.16), 0 0 0 1px rgba(196, 184, 166, 0.45);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-start sm:py-8 px-0 sm:px-4">
+
+  <!-- Reusable SVG Definitions (Realistic Multi-Layered Botanical Petals, Foliage & Fleur-de-lis) -->
+  <svg width="0" height="0" class="hidden" aria-hidden="true">
+    <defs>
+      <!-- Realistic Rose & Petal Gradients -->
+      <radialGradient id="realBlushRose" cx="38%" cy="32%" r="68%">
+        <stop offset="0%" stop-color="#FFF5F6" />
+        <stop offset="35%" stop-color="#F2C8CE" />
+        <stop offset="72%" stop-color="#DDA2AC" />
+        <stop offset="100%" stop-color="#B97883" />
+      </radialGradient>
+
+      <radialGradient id="realBlushCore" cx="45%" cy="40%" r="60%">
+        <stop offset="0%" stop-color="#C9838E" />
+        <stop offset="65%" stop-color="#E7B3BB" />
+        <stop offset="100%" stop-color="#F8DCE0" />
+      </radialGradient>
+
+      <radialGradient id="realCreamRose" cx="38%" cy="32%" r="68%">
+        <stop offset="0%" stop-color="#FFFFFF" />
+        <stop offset="48%" stop-color="#F6EFE5" />
+        <stop offset="82%" stop-color="#E3D5C4" />
+        <stop offset="100%" stop-color="#C7B5A1" />
+      </radialGradient>
+
+      <linearGradient id="realSageLeaf" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#768B70" />
+        <stop offset="50%" stop-color="#566B52" />
+        <stop offset="100%" stop-color="#394B36" />
+      </linearGradient>
+
+      <linearGradient id="realWisteriaPink" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#C98996" />
+        <stop offset="55%" stop-color="#E3B1BA" />
+        <stop offset="100%" stop-color="#F4D7DC" />
+      </linearGradient>
+
+      <linearGradient id="realWisteriaLavender" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#847CA8" />
+        <stop offset="55%" stop-color="#A7A0C6" />
+        <stop offset="100%" stop-color="#D7D2E8" />
+      </linearGradient>
+
+      <linearGradient id="stoneArchGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#CFC7BA" />
+        <stop offset="45%" stop-color="#F1EDE5" />
+        <stop offset="100%" stop-color="#BDB4A6" />
+      </linearGradient>
+
+      <!-- Photorealistic Botanical Rose & Leaf Cluster -->
+      <g id="photorealRoseCluster">
+        <!-- Serrated Botanical Leaves with Vein Highlights -->
+        <g>
+          <path d="M-4 2 C-18 -4, -30 4, -28 11 C-20 13, -10 9, -4 2 Z" fill="url(#realSageLeaf)" />
+          <path d="M-6 3 L-24 9" stroke="#96AA8E" stroke-width="0.6" opacity="0.75" />
+          <path d="M4 2 C18 -4, 30 4, 28 11 C20 13, 10 9, 4 2 Z" fill="url(#realSageLeaf)" />
+          <path d="M6 3 L24 9" stroke="#96AA8E" stroke-width="0.6" opacity="0.75" />
+          <path d="M-3 -5 C-14 -18, -8 -30, -1 -28 C4 -21, 2 -11, -3 -5 Z" fill="#4D6149" />
+          <path d="M3 -5 C14 -18, 8 -30, 1 -28 C-4 -21, -2 -11, 3 -5 Z" fill="#5D7258" />
+          <path d="M0 6 C-7 18, -2 28, 3 26 C7 19, 4 11, 0 6 Z" fill="#475A44" />
+        </g>
+
+        <!-- Secondary White/Cream Ranunculus & Garden Roses -->
+        <g transform="translate(-13, -2)">
+          <circle cx="0" cy="0" r="8.5" fill="url(#realCreamRose)" />
+          <path d="M-6 -1 C-6 -6, 6 -6, 6 -1 C6 4, -5 5, -5 0 C-5 -3.5, 3.5 -3.5, 3.5 -0.5 C3.5 2, -2 2, -2 0" fill="none" stroke="#C5B29E" stroke-width="0.85" />
+          <circle cx="0" cy="0" r="1.6" fill="#A6B08E" />
+        </g>
+
+        <g transform="translate(13, 1)">
+          <circle cx="0" cy="0" r="8" fill="url(#realCreamRose)" />
+          <path d="M-5.5 -1 C-5.5 -5.5, 5.5 -5.5, 5.5 -1 C5.5 3.5, -4.5 4.5, -4.5 0 C-4.5 -3, 3 -3, 3 -0.5" fill="none" stroke="#C5B29E" stroke-width="0.85" />
+          <circle cx="0" cy="0" r="1.5" fill="#A6B08E" />
+        </g>
+
+        <!-- Center Lush Blush English Garden Rose with Layered Petals -->
+        <g transform="translate(0, -1)">
+          <circle cx="0" cy="0" r="12" fill="url(#realBlushRose)" />
+          <!-- Outer Petal Arcs -->
+          <path d="M-10 -2 C-11 -9, 0 -12, 8 -8 C12 -3, 10 7, 3 10 C-4 12, -11 7, -10 -2 Z" fill="none" stroke="#BD7E88" stroke-width="0.8" opacity="0.75" />
+          <!-- Inner Cupped Petals -->
+          <circle cx="0" cy="-0.5" r="7.5" fill="url(#realBlushCore)" />
+          <path d="M-6 -1 C-6 -6.5, 6 -6.5, 6 -1 C6 4.5, -5 5, -5 0 C-5 -3.5, 3.5 -3.5, 3.5 -0.5 C3.5 2, -2.2 2, -2.2 -0.2" fill="none" stroke="#A6616C" stroke-width="1" stroke-linecap="round" />
+          <circle cx="0" cy="-0.5" r="1.8" fill="#9E5763" opacity="0.85" />
+        </g>
+      </g>
+
+      <!-- Photorealistic Trailing Wisteria Clusters -->
+      <g id="photorealWisteriaPink">
+        <ellipse cx="0" cy="4" rx="6" ry="4" fill="#C98895" />
+        <ellipse cx="-4" cy="10" rx="5.5" ry="3.8" fill="#DDA4AF" />
+        <ellipse cx="4" cy="11" rx="5.5" ry="3.8" fill="#D2929F" />
+        <ellipse cx="-3" cy="18" rx="5" ry="3.4" fill="#E6B4BD" />
+        <ellipse cx="3" cy="19" rx="5" ry="3.4" fill="#D99AA7" />
+        <ellipse cx="0" cy="25" rx="4.4" ry="3.2" fill="#ECC1C9" />
+        <ellipse cx="-2.4" cy="31" rx="3.8" ry="2.8" fill="#E5B6BF" />
+        <ellipse cx="2.2" cy="32" rx="3.5" ry="2.7" fill="#F1CED5" />
+        <ellipse cx="0" cy="38" rx="2.9" ry="2.4" fill="#F5D9DE" />
+        <ellipse cx="0" cy="43" rx="2" ry="1.9" fill="#F9E5E9" />
+      </g>
+
+      <g id="photorealWisteriaLavender">
+        <ellipse cx="0" cy="4" rx="6" ry="4" fill="#8179A4" />
+        <ellipse cx="-4" cy="10" rx="5.5" ry="3.8" fill="#9891B8" />
+        <ellipse cx="4" cy="11" rx="5.5" ry="3.8" fill="#8C84AE" />
+        <ellipse cx="-3" cy="18" rx="5" ry="3.4" fill="#ABA5C8" />
+        <ellipse cx="3" cy="19" rx="5" ry="3.4" fill="#9790B7" />
+        <ellipse cx="0" cy="25" rx="4.4" ry="3.2" fill="#B9B4D3" />
+        <ellipse cx="-2.4" cy="31" rx="3.8" ry="2.8" fill="#B0AACA" />
+        <ellipse cx="2.2" cy="32" rx="3.5" ry="2.7" fill="#C7C3DD" />
+        <ellipse cx="0" cy="38" rx="2.9" ry="2.4" fill="#D4D0E5" />
+        <ellipse cx="0" cy="43" rx="2" ry="1.9" fill="#E2DFEE" />
+      </g>
+
+      <!-- Classical Botanical Fleur-de-lis Divider -->
+      <g id="botanicalFlourish">
+        <line x1="-28" y1="0" x2="-7" y2="0" stroke="currentColor" stroke-width="0.65" opacity="0.45" />
+        <line x1="7" y1="0" x2="28" y2="0" stroke="currentColor" stroke-width="0.65" opacity="0.45" />
+        <path d="M0 -4.5 C1.6 -1.2, 1.6 2.2, 0 5.5 C-1.6 2.2, -1.6 -1.2, 0 -4.5 Z" fill="currentColor" opacity="0.8" />
+        <path d="M-1.2 -1 C-4.2 -3.2, -6.5 -1, -4.2 1.2 C-2.6 2.2, -1.2 0.6, -1.2 -1 Z" fill="currentColor" opacity="0.7" />
+        <path d="M1.2 -1 C4.2 -3.2, 6.5 -1, 4.2 1.2 C2.6 2.2, 1.2 0.6, 1.2 -1 Z" fill="currentColor" opacity="0.7" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Main Vertical Luxury Wedding Invitation Container (max-width 480px) -->
+  <main class="w-full max-w-[480px] parchment-surface shadow-invitation overflow-hidden sm:rounded-[4px] relative">
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: HERO / SAVE THE DATE (CINEMATIC LOOPING VIDEO-STYLE SCENE) -->
+    <!-- ===================================================================== -->
+    <section id="save-the-date" class="relative min-h-[640px] sm:min-h-[680px] flex flex-col justify-between pt-11 pb-8 px-4 text-center overflow-hidden select-none">
+
+      <!-- Layer 1: Photorealistic Rose Pergola & Lake Vista with Slow Ken Burns Motion Loop -->
+      <div class="absolute inset-0 z-0 overflow-hidden bg-[#DCE4EC]">
+        <!-- Optional Direct HTML5 Video Hook (Auto-activates if a valid videoSrc is supplied) -->
+        <video
+          id="heroLoopVideo"
+          class="hidden absolute inset-0 w-full h-full object-cover"
+          autoplay
+          loop
+          muted
+          playsinline
+          poster="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=85"
+        ></video>
+
+        <!-- High-Resolution Photorealistic Rose Pergola Overlooking Mountain Lake -->
+        <img
+          id="heroScenicPhoto"
+          src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=88"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=85';"
+          alt="Romantic stone pergola draped in pale blush roses overlooking a misty mountain lake"
+          class="w-full h-full object-cover object-center hero-ken-burns opacity-95"
+        />
+
+        <!-- Soft Atmospheric Sunbeam & Sky-to-Parchment Readability Vignette -->
+        <div
+          class="absolute inset-0 pointer-events-none"
+          style="background: linear-gradient(180deg, rgba(244,241,234,0.94) 0%, rgba(235,240,245,0.74) 24%, rgba(244,241,234,0.14) 48%, rgba(244,241,234,0.22) 72%, rgba(245,242,235,0.94) 91%, #F5F2EB 100%);"
+        ></div>
+
+        <!-- Warm Golden Morning Light Glow -->
+        <div
+          class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[340px] h-[220px] rounded-full pointer-events-none sun-shimmer"
+          style="background: radial-gradient(circle, rgba(255,250,240,0.65) 0%, rgba(255,250,240,0) 72%);"
+        ></div>
+      </div>
+
+      <!-- Layer 2: Interactive HTML5 Canvas for Shimmering Water Ripples, Drifting Rose Petals & Fluttering Butterflies -->
+      <canvas
+        id="heroMotionCanvas"
+        class="absolute inset-0 w-full h-full z-[1] pointer-events-none"
+        aria-hidden="true"
+      ></canvas>
+
+      <!-- Layer 3: Gently Swaying Overhanging Botanical Garlands (Top Left & Top Right) -->
+      <svg class="absolute top-0 left-0 w-36 h-44 z-[2] pointer-events-none sway-left opacity-90" viewBox="0 0 150 180" fill="none">
+        <path d="M-8 -8 C38 8, 72 38, 92 78 C54 66, 24 46, -8 22 Z" fill="#4D5F4A" opacity="0.6" />
+        <ellipse cx="32" cy="24" rx="14" ry="6" transform="rotate(28 32 24)" fill="#3F513D" opacity="0.72" />
+        <ellipse cx="56" cy="46" rx="13" ry="5.5" transform="rotate(38 56 46)" fill="#5C6F59" opacity="0.68" />
+        <ellipse cx="22" cy="54" rx="14" ry="6" transform="rotate(48 22 54)" fill="#4D5F4A" opacity="0.62" />
+        <use href="#photorealRoseCluster" transform="translate(26, 22) scale(0.95)" />
+        <use href="#photorealWisteriaPink" transform="translate(48, 30) scale(0.8)" opacity="0.8" />
+      </svg>
+
+      <svg class="absolute top-0 right-0 w-36 h-48 z-[2] pointer-events-none sway-right opacity-90" viewBox="0 0 150 200" fill="none">
+        <path d="M158 -8 C108 12, 78 46, 62 92 C102 76, 128 52, 158 22 Z" fill="#546651" opacity="0.58" />
+        <ellipse cx="118" cy="22" rx="14" ry="6" transform="rotate(-28 118 22)" fill="#465843" opacity="0.7" />
+        <ellipse cx="96" cy="46" rx="13" ry="5.5" transform="rotate(-38 96 46)" fill="#647760" opacity="0.65" />
+        <use href="#photorealRoseCluster" transform="translate(124, 24) scale(0.95)" />
+        <use href="#photorealWisteriaPink" transform="translate(132, 34) scale(1.05)" opacity="0.85" />
+        <use href="#photorealWisteriaLavender" transform="translate(110, 42) scale(0.9)" opacity="0.75" />
+      </svg>
+
+      <!-- Top Header Lockup: SAVE THE DATE + Rachael & Rubise -->
+      <div class="relative z-10 pt-1">
+        <p class="font-sans text-[9px] sm:text-[10px] tracking-[0.34em] uppercase text-inkPrimary/85 font-medium mb-2 drop-shadow-[0_1px_4px_rgba(255,255,255,0.9)]">
+          SAVE THE DATE
+        </p>
+
+        <div class="leading-none">
+          <h1 class="font-script text-[58px] sm:text-[66px] text-inkPrimary font-normal tracking-normal leading-[0.88] drop-shadow-[0_2px_10px_rgba(255,255,255,0.95)]">
+            Rachael
+          </h1>
+          <span class="block font-serif italic text-[18px] text-inkPrimary/85 my-0.5 drop-shadow-[0_1px_6px_rgba(255,255,255,0.95)]">&amp;</span>
+          <h2 class="font-script text-[58px] sm:text-[66px] text-inkPrimary font-normal tracking-normal leading-[0.88] drop-shadow-[0_2px_10px_rgba(255,255,255,0.95)]">
+            Rubise
+          </h2>
+        </div>
+      </div>
+
+      <!-- Bottom Date Lockup: We're getting married! / FEBRUARY 13 2027 -->
+      <div class="relative z-10 pt-48 pb-2">
+        <p class="font-serif italic text-[14px] sm:text-[15px] text-inkPrimary/90 mb-1.5 drop-shadow-[0_1px_6px_rgba(255,255,255,0.95)]">
+          We're getting married!
+        </p>
+        <div class="flex items-center justify-center gap-3 text-inkPrimary drop-shadow-[0_1px_6px_rgba(255,255,255,0.95)]">
+          <span class="font-sans text-[9px] tracking-[0.28em] uppercase font-medium text-inkPrimary/80">
+            FEBRUARY
+          </span>
+          <span class="font-serif text-[30px] sm:text-[34px] leading-none font-normal text-inkPrimary">
+            13
+          </span>
+          <span class="font-sans text-[9px] tracking-[0.28em] uppercase font-medium text-inkPrimary/80">
+            2027
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1.5: OUR STORY (HOW IT ALL BEGAN)                             -->
+    <!-- ===================================================================== -->
+    <section id="our-story" class="relative pt-10 pb-8 px-6 text-center">
+      <!-- Section Heading -->
+      <h2 class="font-serif italic text-[32px] sm:text-[35px] text-inkPrimary font-normal leading-tight">
+        Our Story
+      </h2>
+      <p class="font-serif italic text-[12px] sm:text-[13px] text-inkMuted mt-1">
+        How it all began
+      </p>
+
+      <!-- Botanical Fleur-de-lis Divider -->
+      <div class="flex justify-center my-3.5 text-inkPrimary">
+        <svg width="64" height="14" viewBox="-32 -7 64 14">
+          <use href="#botanicalFlourish" />
+        </svg>
+      </div>
+
+      <!-- Ornate Vintage Arched Portrait Frame with Shell Crest, Scrolls & Florals -->
+      <div class="relative mx-auto w-[235px] sm:w-[258px] mt-4 mb-6">
+        <!-- Couple Photo Inside Arched Opening -->
+        <div class="relative mx-auto w-[186px] sm:w-[206px] h-[250px] sm:h-[275px] mt-7 rounded-t-[105px] overflow-hidden bg-stone-200 shadow-inner">
+          <img
+            src="Me and Rachael_2.jpg"
+            onerror="this.onerror=null;this.src='https://placehold.co/420x560/E8E3D7/1D273B?text=Me+and+Rachael_2.jpg';"
+            alt="Rachael and Rubise smiling together"
+            class="w-full h-full object-cover object-top"
+          />
+        </div>
+
+        <!-- Carved Cream Vintage Frame, Shell Crest, Corner Scrolls & Botanical Garlands -->
+        <svg class="absolute inset-0 w-full h-full pointer-events-none overflow-visible" viewBox="0 0 260 320" fill="none">
+          <!-- Outer Arched Moulding Frame -->
+          <path
+            d="M31 286 V128 C31 74, 74 36, 130 36 C186 36, 229 74, 229 128 V286 H31 Z"
+            stroke="#DFD5C4"
+            stroke-width="11"
+          />
+          <path
+            d="M31 286 V128 C31 74, 74 36, 130 36 C186 36, 229 74, 229 128 V286 H31 Z"
+            stroke="#EFE9DD"
+            stroke-width="6"
+          />
+          <path
+            d="M36 282 V129 C36 79, 77 42, 130 42 C183 42, 224 79, 224 129 V282 H36 Z"
+            stroke="#C7BAA5"
+            stroke-width="1.2"
+          />
+          <!-- Vertical Fluted Lines on Frame Sides -->
+          <line x1="27" y1="138" x2="27" y2="274" stroke="#C7BAA5" stroke-width="0.7" opacity="0.7" />
+          <line x1="233" y1="138" x2="233" y2="274" stroke="#C7BAA5" stroke-width="0.7" opacity="0.7" />
+
+          <!-- Top Center Carved Scallop Shell Crest -->
+          <g transform="translate(130, 30)">
+            <path d="M-24 10 C-22 -14, -8 -20, 0 -20 C8 -20, 22 -14, 24 10 Z" fill="#EFE9DD" stroke="#C7BAA5" stroke-width="1.2" />
+            <path d="M-16 8 C-14 -8, -5 -14, 0 -14 C5 -14, 14 -8, 16 8" fill="none" stroke="#C7BAA5" stroke-width="0.9" />
+            <line x1="0" y1="-19" x2="0" y2="8" stroke="#C7BAA5" stroke-width="0.9" />
+            <line x1="-8" y1="-15" x2="-4" y2="8" stroke="#C7BAA5" stroke-width="0.8" />
+            <line x1="8" y1="-15" x2="4" y2="8" stroke="#C7BAA5" stroke-width="0.8" />
+            <line x1="-15" y1="-8" x2="-9" y2="8" stroke="#C7BAA5" stroke-width="0.8" />
+            <line x1="15" y1="-8" x2="9" y2="8" stroke="#C7BAA5" stroke-width="0.8" />
+          </g>
+
+          <!-- Bottom Left & Right Scroll Pedestals -->
+          <g transform="translate(26, 286)">
+            <circle cx="0" cy="0" r="10.5" fill="#EFE9DD" stroke="#C7BAA5" stroke-width="1.3" />
+            <path d="M-4 0 A4 4 0 1 1 3 -3" fill="none" stroke="#C7BAA5" stroke-width="1" stroke-linecap="round" />
+          </g>
+          <g transform="translate(234, 286)">
+            <circle cx="0" cy="0" r="10.5" fill="#EFE9DD" stroke="#C7BAA5" stroke-width="1.3" />
+            <path d="M4 0 A4 4 0 1 0 -3 -3" fill="none" stroke="#C7BAA5" stroke-width="1" stroke-linecap="round" />
+          </g>
+
+          <!-- Left Floral Garland (Blush Roses + Trailing Pink & Lavender Wisteria) -->
+          <g transform="translate(46, 56)">
+            <use href="#photorealWisteriaPink" transform="translate(-14, 28) rotate(12) scale(1.18)" />
+            <use href="#photorealWisteriaLavender" transform="translate(0, 32) rotate(4) scale(0.95)" />
+            <use href="#photorealRoseCluster" transform="translate(-2, 8) scale(1.08)" />
+            <use href="#photorealRoseCluster" transform="translate(18, -4) scale(0.68)" />
+          </g>
+
+          <!-- Right Floral Garland (Blush Roses + Trailing Pink & Lavender Wisteria) -->
+          <g transform="translate(214, 56)">
+            <use href="#photorealWisteriaPink" transform="translate(14, 28) rotate(-12) scale(1.18)" />
+            <use href="#photorealWisteriaLavender" transform="translate(0, 32) rotate(-4) scale(0.95)" />
+            <use href="#photorealRoseCluster" transform="translate(2, 8) scale(1.08)" />
+            <use href="#photorealRoseCluster" transform="translate(-18, -4) scale(0.68)" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Subtle Story Caption Card -->
+      <div class="max-w-[330px] mx-auto bg-parchmentLight/75 border border-stone-200/80 rounded-[6px] py-8 px-5 shadow-cardSubtle">
+        <p class="font-serif text-[13.5px] sm:text-[14.5px] text-inkPrimary/90 tracking-wide">
+          It's a long story, lol 😂
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: COUNTDOWN TO THE BIG DAY                                   -->
+    <!-- ===================================================================== -->
+    <section id="countdown" class="relative pt-10 pb-0 text-center">
+      <!-- Section Micro Header -->
+      <p class="font-sans text-[8.5px] tracking-[0.34em] uppercase text-inkMuted font-medium mb-1">
+        COUNTDOWN
+      </p>
+      <h2 class="font-serif italic text-[30px] sm:text-[33px] text-inkPrimary font-normal leading-tight">
+        To the big day
+      </h2>
+      <div class="flex justify-center mt-2 mb-6 text-inkPrimary">
+        <svg width="64" height="14" viewBox="-32 -7 64 14">
+          <use href="#botanicalFlourish" />
+        </svg>
+      </div>
+
+      <!-- Ornate Vintage Filigree Frame Adorned with Realistic Blush Roses & Wisteria -->
+      <div class="relative max-w-[395px] mx-auto px-4 z-10">
+        <div class="relative pt-9 pb-7 px-4">
+          <svg class="absolute inset-0 w-full h-full pointer-events-none overflow-visible" viewBox="0 0 380 155" preserveAspectRatio="none" fill="none">
+            <!-- Delicate Double Vintage Cartouche Border -->
+            <path d="M24 22 H145 C162 22 172 10 190 10 C208 10 218 22 235 22 H356 C366 22 372 28 372 38 V124 C372 135 364 142 352 142 H235 C218 142 208 151 190 151 C172 151 162 142 145 142 H28 C16 142 8 135 8 124 V38 C8 28 14 22 24 22 Z"
+                  stroke="#9B827B" stroke-width="0.9" fill="#FAF8F3" fill-opacity="0.72" />
+            <path d="M28 26 H146 C162 26 173 15 190 15 C207 15 218 26 234 26 H352 C360 26 367 32 367 40 V121 C367 130 360 137 350 137 H234 C218 137 207 146 190 146 C173 146 162 137 146 137 H30 C20 137 13 130 13 121 V40 C13 32 20 26 28 26 Z"
+                  stroke="#B89E96" stroke-width="0.55" />
+
+            <!-- Top Center Shell Crest Ornament -->
+            <path d="M180 22 C180 12, 200 12, 200 22" stroke="#9B827B" stroke-width="0.9" fill="#F5F2EB" />
+            <line x1="190" y1="14" x2="190" y2="23" stroke="#9B827B" stroke-width="0.7" />
+            <line x1="185" y1="16" x2="187" y2="23" stroke="#9B827B" stroke-width="0.6" />
+            <line x1="195" y1="16" x2="193" y2="23" stroke="#9B827B" stroke-width="0.6" />
+
+            <!-- Bottom Corner Scroll Flourishes -->
+            <circle cx="18" cy="132" r="5.5" stroke="#9B827B" stroke-width="0.8" />
+            <circle cx="362" cy="132" r="5.5" stroke="#9B827B" stroke-width="0.8" />
+
+            <!-- Left Corner Realistic Botanical Garland & Wisteria -->
+            <use href="#photorealWisteriaPink" transform="translate(22, 32) scale(1.22)" />
+            <use href="#photorealWisteriaLavender" transform="translate(40, 34) scale(1.08)" />
+            <use href="#photorealRoseCluster" transform="translate(36, 22) scale(1.15)" />
+            <use href="#photorealRoseCluster" transform="translate(76, 21) scale(0.75)" />
+            <use href="#photorealRoseCluster" transform="translate(115, 22) scale(0.6)" />
+
+            <!-- Right Corner Realistic Botanical Garland & Wisteria -->
+            <use href="#photorealWisteriaPink" transform="translate(358, 32) scale(1.22)" />
+            <use href="#photorealWisteriaLavender" transform="translate(340, 34) scale(1.08)" />
+            <use href="#photorealRoseCluster" transform="translate(344, 22) scale(1.15)" />
+            <use href="#photorealRoseCluster" transform="translate(304, 21) scale(0.75)" />
+            <use href="#photorealRoseCluster" transform="translate(265, 22) scale(0.6)" />
+          </svg>
+
+          <!-- Live Countdown Numbers Grid -->
+          <div class="relative z-10 grid grid-cols-4 gap-1 sm:gap-2 max-w-[270px] mx-auto pt-3">
+            <div class="flex flex-col items-center">
+              <span id="cd-days" class="font-serif text-[30px] sm:text-[34px] text-inkPrimary leading-none tracking-tight">58</span>
+              <span class="font-sans text-[6.5px] sm:text-[7px] tracking-[0.22em] uppercase text-inkMuted mt-2">DAYS</span>
+            </div>
+            <div class="flex flex-col items-center">
+              <span id="cd-hours" class="font-serif text-[30px] sm:text-[34px] text-inkPrimary leading-none tracking-tight">11</span>
+              <span class="font-sans text-[6.5px] sm:text-[7px] tracking-[0.22em] uppercase text-inkMuted mt-2">HOURS</span>
+            </div>
+            <div class="flex flex-col items-center">
+              <span id="cd-minutes" class="font-serif text-[30px] sm:text-[34px] text-inkPrimary leading-none tracking-tight">38</span>
+              <span class="font-sans text-[6.5px] sm:text-[7px] tracking-[0.22em] uppercase text-inkMuted mt-2">MINUTES</span>
+            </div>
+            <div class="flex flex-col items-center">
+              <span id="cd-seconds" class="font-serif text-[30px] sm:text-[34px] text-inkPrimary leading-none tracking-tight">28</span>
+              <span class="font-sans text-[6.5px] sm:text-[7px] tracking-[0.22em] uppercase text-inkMuted mt-2">SECONDS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panoramic Realistic Photograph: Stone Garden Balustrade Terrace Overlooking Misty Mountain Lake -->
+      <div class="relative -mt-3 w-full h-[220px] sm:h-[245px] overflow-hidden">
+        <img
+          src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=85"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1200&q=85';"
+          alt="Classical stone garden balustrade terrace overflowing with white and pink roses overlooking a misty mountain lake"
+          class="w-full h-full object-cover object-center"
+        />
+        <!-- Soft Top Parchment Blend & Subtle Floral Foreground Framing -->
+        <div
+          class="absolute inset-0 pointer-events-none"
+          style="background: linear-gradient(180deg, #F5F2EB 0%, rgba(245,242,235,0.45) 22%, rgba(245,242,235,0) 55%, rgba(245,242,235,0.35) 90%, #F5F2EB 100%);"
+        ></div>
+        <!-- Foreground Realistic Rose & Cypress Corner Accents to Tie Into Balustrade -->
+        <svg class="absolute bottom-0 left-0 w-36 h-32 pointer-events-none" viewBox="0 0 140 120" fill="none">
+          <use href="#photorealRoseCluster" transform="translate(26, 62) scale(1.25)" />
+          <use href="#photorealRoseCluster" transform="translate(64, 82) scale(1.05)" />
+          <use href="#photorealRoseCluster" transform="translate(18, 98) scale(1.15)" />
+        </svg>
+        <svg class="absolute bottom-0 right-0 w-36 h-32 pointer-events-none" viewBox="0 0 140 120" fill="none">
+          <use href="#photorealRoseCluster" transform="translate(114, 62) scale(1.25)" />
+          <use href="#photorealRoseCluster" transform="translate(76, 82) scale(1.05)" />
+          <use href="#photorealRoseCluster" transform="translate(122, 98) scale(1.15)" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: THE VENUE (DEEP MIDNIGHT NAVY BLOCK #13213C)               -->
+    <!-- ===================================================================== -->
+    <section id="venue" class="relative px-3 sm:px-5 pb-8 -mt-2">
+      <div class="relative bg-navyDeep text-white rounded-[3px] pt-10 pb-12 px-6 text-center shadow-lg overflow-hidden">
+        <!-- Delicate Double Corner Flourishes -->
+        <div class="absolute inset-2.5 border border-white/15 pointer-events-none rounded-[2px]">
+          <span class="absolute top-1.5 left-1.5 w-2.5 h-2.5 border-t border-l border-white/40"></span>
+          <span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 border-t border-r border-white/40"></span>
+          <span class="absolute bottom-1.5 left-1.5 w-2.5 h-2.5 border-b border-l border-white/40"></span>
+          <span class="absolute bottom-1.5 right-1.5 w-2.5 h-2.5 border-b border-r border-white/40"></span>
+        </div>
+
+        <!-- Arched Classical Stone Garden Portal Framing Realistic Rose Pergola Lake View -->
+        <div class="relative z-10 mx-auto w-[148px] sm:w-[162px] mb-6">
+          <div class="relative rounded-t-full p-[6px] bg-gradient-to-b from-[#EDE8DF] via-[#DFD8CC] to-[#C6BEB0] shadow-md">
+            <div class="relative aspect-[3/4] rounded-t-full overflow-hidden border border-[#B5ACA0]">
+              <img
+                src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=85"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=600&q=85';"
+                alt="Arched stone garden window framing a rose pergola lake view"
+                class="w-full h-full object-cover object-center scale-110"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/15 via-transparent to-white/15"></div>
+            </div>
+            <!-- Stone Window Sill Base -->
+            <div class="h-2.5 -mx-1.5 mt-0.5 rounded-[1px] bg-[#EFECE5] border border-[#B7AEA0] shadow-sm"></div>
+          </div>
+
+          <!-- Realistic Cascading Rose & Wisteria Garland on Top-Left of Stone Arch -->
+          <svg class="absolute -top-3 -left-3 w-28 h-32 pointer-events-none overflow-visible" viewBox="0 0 110 120" fill="none">
+            <use href="#photorealWisteriaPink" transform="translate(16, 42) scale(0.95)" />
+            <use href="#photorealRoseCluster" transform="translate(26, 28) scale(0.95)" />
+            <use href="#photorealRoseCluster" transform="translate(52, 12) scale(0.85)" />
+            <use href="#photorealRoseCluster" transform="translate(16, 56) scale(0.75)" />
+          </svg>
+          <!-- Small Rose Accent on Bottom-Right Sill -->
+          <svg class="absolute -bottom-2 -right-2 w-14 h-14 pointer-events-none overflow-visible" viewBox="-28 -28 56 56" fill="none">
+            <use href="#photorealRoseCluster" transform="scale(0.75)" />
+          </svg>
+        </div>
+
+        <!-- Venue Typography -->
+        <h2 class="relative z-10 font-serif italic text-[30px] sm:text-[34px] text-white font-normal tracking-wide">
+          The Venue
+        </h2>
+        <p class="relative z-10 font-serif italic text-[12px] sm:text-[13px] text-white/75 mt-1">
+          Where we'll celebrate our love
+        </p>
+
+        <!-- Botanical Fleur-de-lis Divider -->
+        <div class="relative z-10 flex justify-center my-4 text-white/80">
+          <svg width="64" height="14" viewBox="-32 -7 64 14">
+            <use href="#botanicalFlourish" />
+          </svg>
+        </div>
+
+        <!-- Location Name -->
+        <p class="relative z-10 font-script text-[38px] sm:text-[44px] text-white/95 leading-tight mt-1">
+          Ekiti State
+        </p>
+
+        <!-- Venue Status Label -->
+        <p class="relative z-10 font-sans text-[8px] sm:text-[8.5px] tracking-[0.28em] uppercase text-white/75 font-medium mt-2 mb-6">
+          VENUE TO BE ANNOUNCED
+        </p>
+
+        <!-- Add To Calendar Pill Button -->
+        <div class="relative z-10 inline-block">
+          <button
+            id="calendarBtn"
+            type="button"
+            class="group inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border border-white/30 bg-white/5 hover:bg-white/15 active:scale-[0.98] transition-all duration-200 text-white font-sans text-[8.5px] tracking-[0.24em] uppercase font-medium cursor-pointer"
+          >
+            <svg class="w-3.5 h-3.5 text-white/85 group-hover:text-white transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="4" width="18" height="18" rx="2.5" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span>ADD TO CALENDAR</span>
+          </button>
+
+          <!-- Calendar Options Dropdown -->
+          <div
+            id="calendarMenu"
+            class="hidden mt-2.5 w-56 mx-auto bg-parchmentLight text-inkPrimary rounded-lg shadow-xl border border-stone-300/80 overflow-hidden text-left z-30"
+          >
+            <button
+              type="button"
+              id="downloadIcsBtn"
+              class="w-full px-4 py-2.5 text-[11px] font-sans font-medium hover:bg-parchmentDark/60 flex items-center gap-2.5 transition-colors cursor-pointer"
+            >
+              <svg class="w-3.5 h-3.5 text-navyDeep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Apple / Outlook (.ics)</span>
+            </button>
+            <a
+              id="googleCalLink"
+              href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rachael+%26+Rubise+Wedding&dates=20270213T100000/20270213T180000&details=We%27re+getting+married!+Celebrate+with+Rachael+%26+Rubise+in+Ekiti+State.&location=Ekiti+State,+Nigeria"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full px-4 py-2.5 text-[11px] font-sans font-medium hover:bg-parchmentDark/60 flex items-center gap-2.5 border-t border-stone-200 transition-colors"
+            >
+              <svg class="w-3.5 h-3.5 text-navyDeep" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+              <span>Google Calendar</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: COLOUR OF THE DAY (KEEP EDITORIAL ILLUSTRATED 6 GUESTS)    -->
+    <!-- ===================================================================== -->
+    <section id="colour-of-the-day" class="relative pt-8 pb-10 px-6 text-center">
+      <h2 class="font-serif italic text-[30px] sm:text-[33px] text-inkPrimary font-normal leading-tight">
+        Colour Of The Day
+      </h2>
+      <p class="font-serif italic text-[12px] sm:text-[13px] text-inkMuted mt-1">
+        Gold &amp; Burnt Orange
+      </p>
+
+      <!-- Botanical Fleur-de-lis Divider -->
+      <div class="flex justify-center my-3 text-inkPrimary">
+        <svg width="64" height="14" viewBox="-32 -7 64 14">
+          <use href="#botanicalFlourish" />
+        </svg>
+      </div>
+
+      <!-- Editorial Fashion Watercolor Illustration of 6 Stylish Wedding Guests (Preserved as requested) -->
+      <div class="max-w-[330px] mx-auto mt-4 mb-0">
+        <svg viewBox="0 0 360 195" class="w-full h-auto block" role="img" aria-label="Fashion illustration of six stylishly dressed wedding guests in warm natural tones">
+          <!-- Subtle Ground Shadow -->
+          <ellipse cx="180" cy="186" rx="145" ry="5" fill="#D5CFC3" opacity="0.55" />
+
+          <!-- GUEST 1 (Far Left): Woman in Flowing Blush-Gold Floral Gown -->
+          <g transform="translate(46, 20)">
+            <circle cx="16" cy="15" r="7" fill="#5A3E36" />
+            <circle cx="17" cy="16" r="5.5" fill="#DFB89E" />
+            <path d="M10 14 C10 8, 22 8, 22 15 C19 12, 13 12, 10 14 Z" fill="#4A322B" />
+            <rect x="15" y="21" width="3.5" height="6" fill="#DFB89E" />
+            <path d="M10 27 L23 27 L25 56 L8 56 Z" fill="#D8B3A6" />
+            <path d="M8 56 L25 56 L33 160 L1 160 Z" fill="#E3C4B8" />
+            <path d="M13 56 L10 160 M19 56 L23 160" stroke="#C59C8E" stroke-width="0.8" opacity="0.7" />
+            <circle cx="14" cy="88" r="2.2" fill="#D4AF37" opacity="0.55" />
+            <circle cx="21" cy="112" r="2.5" fill="#B8522A" opacity="0.45" />
+            <circle cx="11" cy="132" r="2" fill="#D4AF37" opacity="0.5" />
+            <path d="M10 29 L5 58 L11 66" fill="none" stroke="#DFB89E" stroke-width="3" stroke-linecap="round" />
+            <rect x="4" y="64" width="9" height="6" rx="1.5" fill="#D4AF37" />
+          </g>
+
+          <!-- GUEST 2: Man in Cream Linen Suit & Sage Tie -->
+          <g transform="translate(88, 10)">
+            <path d="M11 12 C11 5, 24 5, 24 13 C24 16, 11 16, 11 12 Z" fill="#3C2E28" />
+            <ellipse cx="18" cy="16" rx="5.5" ry="6.5" fill="#D9B196" />
+            <polygon points="14,24 22,24 20,56 16,56" fill="#FFFFFF" />
+            <polygon points="17.5,25 19,25 19.5,48 18,51 16.5,48" fill="#6E7F6B" />
+            <path d="M8 25 L15 24 L17 68 L6 68 Z" fill="#EFECE4" stroke="#D5CFC3" stroke-width="0.6" />
+            <path d="M28 25 L21 24 L19 68 L30 68 Z" fill="#EFECE4" stroke="#D5CFC3" stroke-width="0.6" />
+            <path d="M9 68 L17.5 68 L16.5 166 L10 166 Z" fill="#E8E4DA" />
+            <path d="M18.5 68 L27 68 L26 166 L19.5 166 Z" fill="#E3DFD4" />
+            <ellipse cx="13" cy="169" rx="4.5" ry="2.2" fill="#8C583A" />
+            <ellipse cx="23" cy="169" rx="4.5" ry="2.2" fill="#8C583A" />
+          </g>
+
+          <!-- GUEST 3 (Center-Left): Woman in Wide-Brim Sun Hat & Warm Ochre/Floral Maxi Dress -->
+          <g transform="translate(133, 14)">
+            <ellipse cx="20" cy="15" rx="22" ry="5.5" transform="rotate(-14 20 15)" fill="#D7B48A" stroke="#B99164" stroke-width="0.6" />
+            <path d="M12 13 C13 7, 25 6, 27 12 Z" fill="#C9A276" />
+            <ellipse cx="19" cy="19" rx="5" ry="5.8" fill="#D8B094" />
+            <path d="M13 18 C12 24, 14 28, 16 29" stroke="#4D352C" stroke-width="3" stroke-linecap="round" />
+            <path d="M13 27 L25 27 L27 56 L11 56 Z" fill="#9E7B66" />
+            <path d="M11 56 L27 56 L35 164 L4 164 Z" fill="#B5937B" />
+            <rect x="11" y="54" width="16" height="3" fill="#B8522A" />
+            <path d="M15 57 L12 164 M22 57 L26 164" stroke="#7D5E4B" stroke-width="0.8" opacity="0.65" />
+            <circle cx="17" cy="84" r="3" fill="#E8D5B7" opacity="0.6" />
+            <circle cx="23" cy="108" r="2.8" fill="#D4AF37" opacity="0.6" />
+            <circle cx="14" cy="130" r="3.2" fill="#E8D5B7" opacity="0.6" />
+          </g>
+
+          <!-- GUEST 4 (Center-Right): Man in Tailored Olive-Taupe Suit -->
+          <g transform="translate(182, 10)">
+            <path d="M12 12 C12 5, 25 5, 25 13 C25 16, 12 16, 12 12 Z" fill="#2E221D" />
+            <ellipse cx="18.5" cy="16" rx="5.5" ry="6.5" fill="#D4AA8E" />
+            <path d="M14 19 Q18.5 23 23 19" fill="none" stroke="#3B2B24" stroke-width="1.4" />
+            <polygon points="14,24 23,24 21,62 16,62" fill="#F9F8F5" />
+            <path d="M7 25 L15 24 L17 72 L6 72 Z" fill="#7D7F70" />
+            <path d="M30 25 L22 24 L20 72 L31 72 Z" fill="#737566" />
+            <path d="M9 72 L18 72 L17 166 L10 166 Z" fill="#7D7F70" />
+            <path d="M19 72 L28 72 L27 166 L20 166 Z" fill="#737566" />
+            <ellipse cx="13.5" cy="169" rx="4.5" ry="2.2" fill="#6D412A" />
+            <ellipse cx="23.5" cy="169" rx="4.5" ry="2.2" fill="#6D412A" />
+          </g>
+
+          <!-- GUEST 5: Woman in Soft Slate-Lavender Flowing Dress -->
+          <g transform="translate(228, 22)">
+            <circle cx="19" cy="10" r="4" fill="#463029" />
+            <ellipse cx="16" cy="16" rx="5.2" ry="6" fill="#DDB69B" />
+            <path d="M11 14 C12 9, 21 9, 21 15 Z" fill="#463029" />
+            <path d="M11 26 L22 26 L24 54 L9 54 Z" fill="#9BA6B8" />
+            <path d="M9 54 L24 54 L31 158 L3 158 Z" fill="#B2BDCE" />
+            <path d="M14 54 L11 158 M19 54 L23 158" stroke="#8592A6" stroke-width="0.8" opacity="0.65" />
+          </g>
+
+          <!-- GUEST 6 (Far Right): Man in Warm Cream Suit & Sunglasses -->
+          <g transform="translate(270, 12)">
+            <path d="M11 12 C11 5, 24 5, 24 13 Z" fill="#3B2B23" />
+            <ellipse cx="17.5" cy="16" rx="5.5" ry="6.5" fill="#D6AC90" />
+            <rect x="13" y="14" width="4" height="2.2" rx="0.5" fill="#222" />
+            <rect x="18" y="14" width="4" height="2.2" rx="0.5" fill="#222" />
+            <path d="M7 25 L28 25 L29 70 L6 70 Z" fill="#F2EFE8" stroke="#D7D1C5" stroke-width="0.6" />
+            <polygon points="15,25 20,25 19,46 16,46" fill="#FFFFFF" />
+            <path d="M9 70 L17 70 L16 165 L10 165 Z" fill="#EBE7DE" />
+            <path d="M18 70 L26 70 L25 165 L19 165 Z" fill="#E5E0D5" />
+            <ellipse cx="13" cy="168" rx="4.2" ry="2.1" fill="#4A352A" />
+            <ellipse cx="22" cy="168" rx="4.2" ry="2.1" fill="#4A352A" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Thin-Bordered Dress Code & Swatch Box -->
+      <div class="max-w-[330px] mx-auto border border-stone-300/90 bg-parchmentLight/65 px-5 py-6 rounded-[2px]">
+        <p class="font-serif text-[12px] sm:text-[12.5px] text-inkPrimary/85 leading-relaxed">
+          Formal attire in natural and warm tones is encouraged.
+        </p>
+
+        <!-- Two Circular Color Swatches: Gold (#D4AF37) & Burnt Orange (#B8522A) -->
+        <div class="flex items-center justify-center gap-4 mt-4">
+          <div class="group relative flex flex-col items-center">
+            <span
+              class="w-7 h-7 rounded-full bg-goldSwatch shadow-inner border border-black/10 block transition-transform duration-200 group-hover:scale-110 cursor-pointer"
+              title="Gold"
+              aria-label="Gold colour swatch"
+            ></span>
+            <span class="mt-1.5 font-sans text-[7px] tracking-[0.18em] uppercase text-inkMuted opacity-85 group-hover:opacity-100 transition-opacity">
+              Gold
+            </span>
+          </div>
+
+          <div class="group relative flex flex-col items-center">
+            <span
+              class="w-7 h-7 rounded-full bg-burntOrange shadow-inner border border-black/10 block transition-transform duration-200 group-hover:scale-110 cursor-pointer"
+              title="Burnt Orange"
+              aria-label="Burnt Orange colour swatch"
+            ></span>
+            <span class="mt-1.5 font-sans text-[7px] tracking-[0.18em] uppercase text-inkMuted opacity-85 group-hover:opacity-100 transition-opacity">
+              Burnt Orange
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 5: GIFTS & BANK TRANSFER                                      -->
+    <!-- ===================================================================== -->
+    <section id="gifts" class="relative pt-8 pb-12 px-6 text-center">
+      <h2 class="font-serif italic text-[30px] sm:text-[33px] text-inkPrimary font-normal leading-tight">
+        Gifts
+      </h2>
+
+      <p class="max-w-[315px] mx-auto font-serif text-[12px] sm:text-[12.5px] text-inkMuted leading-relaxed mt-2">
+        Your presence is the most important thing to us. If you wish to give us a gift, you can do so in any way that suits you best.
+      </p>
+
+      <!-- Botanical Fleur-de-lis Divider -->
+      <div class="flex justify-center my-4 text-inkPrimary">
+        <svg width="64" height="14" viewBox="-32 -7 64 14">
+          <use href="#botanicalFlourish" />
+        </svg>
+      </div>
+
+      <!-- Realistic Blush Rose, White Ranunculus & Trailing Wisteria Cluster perched atop Bank Transfer Card -->
+      <div class="relative max-w-[330px] mx-auto mt-3">
+        <div class="flex justify-center -mb-5 relative z-10 pointer-events-none">
+          <svg width="96" height="76" viewBox="-48 -38 96 76" role="img" aria-label="Realistic blush pink rose, white ranunculus, and trailing lavender wisteria cluster">
+            <use href="#photorealWisteriaPink" transform="translate(-15, 6) rotate(14) scale(0.9)" />
+            <use href="#photorealWisteriaLavender" transform="translate(15, 6) rotate(-14) scale(0.9)" />
+            <use href="#photorealRoseCluster" transform="translate(0, -5) scale(1.32)" />
+          </svg>
+        </div>
+
+        <!-- Bank Transfer Card -->
+        <div class="border border-stone-300/90 bg-parchmentLight/85 pt-7 pb-5 px-5 rounded-[2px] text-left shadow-cardSubtle">
+          <h3 class="font-serif italic text-[18px] text-inkPrimary font-normal mb-3.5">
+            Bank transfer
+          </h3>
+
+          <div class="divide-y divide-stone-200/90 text-[10px]">
+            <!-- Account Holder Row -->
+            <div class="py-2.5 flex items-center justify-between gap-2">
+              <span class="font-sans text-[7.5px] tracking-[0.16em] uppercase text-inkMuted leading-tight w-24 shrink-0">
+                ACCOUNT<br />HOLDER
+              </span>
+              <div class="flex items-center gap-2 ml-auto">
+                <span id="acc-holder" class="font-serif text-[12px] text-inkPrimary font-medium">
+                  Rubise Manasseh
+                </span>
+                <button
+                  type="button"
+                  data-copy-target="acc-holder"
+                  aria-label="Copy account holder name"
+                  class="copy-btn p-1.5 rounded hover:bg-stone-200/70 text-inkMuted hover:text-inkPrimary transition-colors cursor-pointer"
+                >
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Account Number Row -->
+            <div class="py-2.5 flex items-center justify-between gap-2">
+              <span class="font-sans text-[7.5px] tracking-[0.16em] uppercase text-inkMuted leading-tight w-24 shrink-0">
+                ACCOUNT<br />NUMBER
+              </span>
+              <div class="flex items-center gap-2 ml-auto">
+                <span id="acc-number" class="font-serif text-[12.5px] text-inkPrimary font-medium tracking-wide">
+                  0012521470
+                </span>
+                <button
+                  type="button"
+                  data-copy-target="acc-number"
+                  aria-label="Copy account number"
+                  class="copy-btn p-1.5 rounded hover:bg-stone-200/70 text-inkMuted hover:text-inkPrimary transition-colors cursor-pointer"
+                >
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Reference / Bank Name Row -->
+            <div class="py-2.5 flex items-center justify-between gap-2">
+              <span class="font-sans text-[7.5px] tracking-[0.16em] uppercase text-inkMuted leading-tight w-24 shrink-0">
+                REFERENCE
+              </span>
+              <div class="flex items-center gap-2 ml-auto">
+                <span id="acc-bank" class="font-serif text-[12px] text-inkPrimary font-medium">
+                  Stanbic IBTC Bank
+                </span>
+                <button
+                  type="button"
+                  data-copy-target="acc-bank"
+                  aria-label="Copy bank name"
+                  class="copy-btn p-1.5 rounded hover:bg-stone-200/70 text-inkMuted hover:text-inkPrimary transition-colors cursor-pointer"
+                >
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Expandable "Other gift ideas" Accordion Box -->
+        <div class="mt-3 border border-stone-300/90 bg-parchmentLight/75 rounded-[2px] text-left">
+          <button
+            id="giftIdeasToggle"
+            type="button"
+            aria-expanded="false"
+            class="w-full px-5 py-3 flex items-center justify-between text-left cursor-pointer hover:bg-parchmentDark/30 transition-colors"
+          >
+            <div class="flex items-center gap-2">
+              <span class="font-serif italic text-[15px] text-inkPrimary">
+                Other gift ideas
+              </span>
+              <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-stone-200/80 text-inkPrimary font-sans text-[9px] font-medium">
+                9
+              </span>
+            </div>
+            <svg id="giftIdeasChevron" class="w-3.5 h-3.5 text-inkMuted transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+
+          <div id="giftIdeasPanel" class="accordion-content">
+            <div class="accordion-inner">
+              <div class="px-3.5 pb-4 pt-2 border-t border-stone-200/80 space-y-2">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-[4px] bg-white/75 hover:bg-white border border-stone-200/80 transition-colors group"
+                >
+                  <span class="font-serif text-[12.5px] text-inkPrimary underline underline-offset-4 decoration-stone-400/80 group-hover:decoration-inkPrimary">
+                    Air fryer
+                  </span>
+                  <svg class="w-3.5 h-3.5 text-inkMuted group-hover:text-inkPrimary transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-[4px] bg-white/75 hover:bg-white border border-stone-200/80 transition-colors group"
+                >
+                  <span class="font-serif text-[12.5px] text-inkPrimary underline underline-offset-4 decoration-stone-400/80 group-hover:decoration-inkPrimary">
+                    Microwave
+                  </span>
+                  <svg class="w-3.5 h-3.5 text-inkMuted group-hover:text-inkPrimary transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-[4px] bg-white/75 hover:bg-white border border-stone-200/80 transition-colors group"
+                >
+                  <span class="font-serif text-[12.5px] text-inkPrimary underline underline-offset-4 decoration-stone-400/80 group-hover:decoration-inkPrimary">
+                    Dinnerware set
+                  </span>
+                  <svg class="w-3.5 h-3.5 text-inkMuted group-hover:text-inkPrimary transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-[4px] bg-white/75 hover:bg-white border border-stone-200/80 transition-colors group"
+                >
+                  <span class="font-serif text-[12.5px] text-inkPrimary underline underline-offset-4 decoration-stone-400/80 group-hover:decoration-inkPrimary">
+                    Food Processor
+                  </span>
+                  <svg class="w-3.5 h-3.5 text-inkMuted group-hover:text-inkPrimary transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-[4px] bg-white/75 hover:bg-white border border-stone-200/80 transition-colors group"
+                >
+                  <span class="font-serif text-[12.5px] text-inkPrimary underline underline-offset-4 decoration-stone-400/80 group-hover:decoration-inkPrimary">
+                    Cutlery Set
+                  </span>
+                  <svg class="w-3.5 h-3.5 text-inkMuted group-hover:text-inkPrimary transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-[4px] bg-white/75 hover:bg-white border border-stone-200/80 transition-colors group"
+                >
+                  <span class="font-serif text-[12.5px] text-inkPrimary underline underline-offset-4 decoration-stone-400/80 group-hover:decoration-inkPrimary">
+                    Electric kettle
+                  </span>
+                  <svg class="w-3.5 h-3.5 text-inkMuted group-hover:text-inkPrimary transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-[4px] bg-white/75 hover:bg-white border border-stone-200/80 transition-colors group"
+                >
+                  <span class="font-serif text-[12.5px] text-inkPrimary underline underline-offset-4 decoration-stone-400/80 group-hover:decoration-inkPrimary">
+                    Knife Sharpener
+                  </span>
+                  <svg class="w-3.5 h-3.5 text-inkMuted group-hover:text-inkPrimary transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-[4px] bg-white/75 hover:bg-white border border-stone-200/80 transition-colors group"
+                >
+                  <span class="font-serif text-[12.5px] text-inkPrimary underline underline-offset-4 decoration-stone-400/80 group-hover:decoration-inkPrimary">
+                    Bedsheet set
+                  </span>
+                  <svg class="w-3.5 h-3.5 text-inkMuted group-hover:text-inkPrimary transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between px-3.5 py-2.5 rounded-[4px] bg-white/75 hover:bg-white border border-stone-200/80 transition-colors group"
+                >
+                  <span class="font-serif text-[12.5px] text-inkPrimary underline underline-offset-4 decoration-stone-400/80 group-hover:decoration-inkPrimary">
+                    Washing Machine
+                  </span>
+                  <svg class="w-3.5 h-3.5 text-inkMuted group-hover:text-inkPrimary transition-colors shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                    <polyline points="15 3 21 3 21 9" />
+                    <line x1="10" y1="14" x2="21" y2="3" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 6: CONFIRM YOUR ATTENDANCE (RSVP STATIONERY IN ENVELOPE)      -->
+    <!-- ===================================================================== -->
+    <section id="rsvp" class="relative pt-4 pb-8 px-5 sm:px-8">
+      <div class="relative max-w-[360px] mx-auto">
+
+        <!-- Cream Stationery Card -->
+        <div class="relative z-10 stationery-card rounded-t-[4px] rounded-b-[2px] border border-[#D8CFC2] pt-2 pb-9 px-6 sm:px-8">
+          <div class="absolute inset-2 border border-[#DFD6C7] pointer-events-none rounded-[2px]"></div>
+
+          <!-- Top Lush Realistic Rose & Hanging Pink/Lavender Wisteria Arrangement -->
+          <div class="relative -mx-4 -mt-1 mb-2">
+            <svg viewBox="0 0 320 115" class="w-full h-auto block" role="img" aria-label="Realistic blush roses and hanging pink and lavender wisteria">
+              <g opacity="0.9">
+                <ellipse cx="95" cy="36" rx="34" ry="12" transform="rotate(-18 95 36)" fill="#566B52" />
+                <ellipse cx="225" cy="36" rx="34" ry="12" transform="rotate(18 225 36)" fill="#566B52" />
+                <ellipse cx="62" cy="48" rx="26" ry="10" transform="rotate(-35 62 48)" fill="#6C8167" />
+                <ellipse cx="258" cy="48" rx="26" ry="10" transform="rotate(35 258 48)" fill="#6C8167" />
+              </g>
+
+              <use href="#photorealWisteriaPink" transform="translate(126, 36) scale(1.42)" />
+              <use href="#photorealWisteriaPink" transform="translate(110, 38) scale(1.08)" />
+              <use href="#photorealWisteriaLavender" transform="translate(194, 36) scale(1.42)" />
+              <use href="#photorealWisteriaLavender" transform="translate(210, 38) scale(1.08)" />
+
+              <use href="#photorealRoseCluster" transform="translate(160, 26) scale(1.35)" />
+              <use href="#photorealRoseCluster" transform="translate(116, 30) scale(1.0)" />
+              <use href="#photorealRoseCluster" transform="translate(204, 30) scale(1.0)" />
+              <use href="#photorealRoseCluster" transform="translate(76, 40) scale(0.85)" />
+              <use href="#photorealRoseCluster" transform="translate(244, 40) scale(0.85)" />
+            </svg>
+          </div>
+
+          <!-- RSVP Heading -->
+          <div class="text-center relative z-10">
+            <h2 class="font-script text-[38px] sm:text-[42px] text-inkPrimary leading-[1.02]">
+              Confirm Your<br />Attendance
+            </h2>
+            <p class="font-serif italic text-[12px] text-inkMuted mt-2">
+              We hope you can celebrate with us
+            </p>
+            <div class="flex justify-center my-3 text-inkPrimary">
+              <svg width="64" height="14" viewBox="-32 -7 64 14">
+                <use href="#botanicalFlourish" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Interactive RSVP Form -->
+          <form id="rsvpForm" class="relative z-10 mt-5 space-y-5 text-left" novalidate>
+            <!-- Full Name Input -->
+            <div>
+              <label for="guestName" class="block font-sans text-[7.5px] tracking-[0.2em] uppercase text-inkMuted font-medium mb-1.5">
+                FULL NAME *
+              </label>
+              <input
+                type="text"
+                id="guestName"
+                name="guestName"
+                required
+                placeholder="Your full name"
+                class="w-full bg-transparent border-b border-stone-400/75 focus:border-navyDeep py-1.5 text-[12.5px] font-serif text-inkPrimary placeholder:text-stone-400 placeholder:italic focus:outline-none transition-colors"
+              />
+              <p id="nameError" class="hidden text-[10px] font-sans text-burntOrange mt-1">
+                Please enter your full name.
+              </p>
+            </div>
+
+            <!-- Attendance Radio Group -->
+            <div>
+              <span class="block font-sans text-[7.5px] tracking-[0.2em] uppercase text-inkMuted font-medium mb-2.5">
+                WILL YOU ATTEND? *
+              </span>
+              <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+                <label class="inline-flex items-center gap-2 cursor-pointer select-none">
+                  <input type="radio" name="attending" value="yes" checked class="custom-radio" />
+                  <span class="font-serif text-[12px] text-inkPrimary">Yes, I'll be there</span>
+                </label>
+                <label class="inline-flex items-center gap-2 cursor-pointer select-none">
+                  <input type="radio" name="attending" value="no" class="custom-radio" />
+                  <span class="font-serif text-[12px] text-inkPrimary">I won't be able to attend</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Optional Message Textarea -->
+            <div>
+              <label for="guestMessage" class="block font-sans text-[7.5px] tracking-[0.2em] uppercase text-inkMuted font-medium mb-2">
+                MESSAGE FOR THE COUPLE (OPTIONAL)
+              </label>
+              <textarea
+                id="guestMessage"
+                name="guestMessage"
+                rows="3"
+                placeholder="Write us a few words..."
+                class="w-full bg-white/45 border border-stone-300/90 focus:border-navyDeep rounded-[2px] p-2.5 text-[12px] font-serif text-inkPrimary placeholder:text-stone-400 placeholder:italic focus:outline-none transition-colors resize-none"
+              ></textarea>
+            </div>
+
+            <!-- Submit Button with Overlapping Realistic Wisteria Floral Sprig -->
+            <div class="relative pt-1">
+              <button
+                type="submit"
+                class="w-full bg-navyDeep hover:bg-[#1E3156] active:scale-[0.99] text-white rounded-full py-3 px-6 flex items-center justify-center gap-2 font-sans text-[8.5px] tracking-[0.24em] uppercase font-medium shadow-md transition-all cursor-pointer"
+              >
+                <svg class="w-3 h-3 text-white/85" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+                <span>SEND RESPONSE</span>
+              </button>
+
+              <!-- Delicate Realistic Floral Sprig Overlapping Right End of Button -->
+              <svg class="w-11 h-11 absolute -right-2.5 -bottom-2 pointer-events-none" viewBox="-22 -22 44 44" aria-hidden="true">
+                <use href="#photorealWisteriaPink" transform="translate(2, 2) rotate(-25) scale(0.65)" />
+                <use href="#photorealRoseCluster" transform="translate(0, -2) scale(0.68)" />
+              </svg>
+            </div>
+          </form>
+
+          <!-- RSVP Confirmation State -->
+          <div id="rsvpSuccess" class="hidden relative z-10 mt-6 py-6 px-3 text-center bg-white/60 border border-stone-200 rounded-[3px]">
+            <div class="w-9 h-9 rounded-full bg-navyDeep text-white flex items-center justify-center mx-auto mb-3">
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+            </div>
+            <h3 class="font-serif italic text-[21px] text-inkPrimary">Thank You!</h3>
+            <p id="rsvpSuccessText" class="font-serif text-[12px] text-inkMuted mt-1.5 leading-relaxed">
+              Your response has been recorded. We can't wait to celebrate with you!
+            </p>
+            <button
+              type="button"
+              id="resetRsvpBtn"
+              class="mt-4 font-sans text-[8px] tracking-[0.2em] uppercase text-navyDeep underline underline-offset-4 hover:opacity-75 cursor-pointer"
+            >
+              Update or send another response
+            </button>
+          </div>
+        </div>
+
+        <!-- Illustrated Cream Paper Envelope Pocket at Bottom of RSVP Card -->
+        <div class="relative -mx-3 -mt-6 z-20 pointer-events-none">
+          <svg viewBox="0 0 380 155" class="w-full h-auto block drop-shadow-md" role="img" aria-label="Illustrated vintage cream envelope with realistic roses and wisteria">
+            <path d="M8 12 L24 2 L24 28 Z" fill="#D5CEC2" />
+            <path d="M372 12 L356 2 L356 28 Z" fill="#D5CEC2" />
+            <rect x="8" y="12" width="364" height="136" rx="3" fill="#EDE7DC" stroke="#CFC7B9" stroke-width="0.9" />
+            <path d="M8 12 L190 95 L372 12" fill="none" stroke="#D5CEC2" stroke-width="0.9" />
+            <path d="M8 148 L152 78" fill="none" stroke="#D5CEC2" stroke-width="0.8" />
+            <path d="M372 148 L228 78" fill="none" stroke="#D5CEC2" stroke-width="0.8" />
+
+            <!-- Lush Left Bouquet of Realistic Blush Roses & Pink/Lavender Wisteria on Envelope -->
+            <g transform="translate(68, 52)">
+              <use href="#photorealWisteriaPink" transform="translate(-14, 18) scale(1.38)" />
+              <use href="#photorealWisteriaLavender" transform="translate(12, 20) scale(1.38)" />
+              <use href="#photorealRoseCluster" transform="translate(-2, 0) scale(1.48)" />
+              <use href="#photorealRoseCluster" transform="translate(-24, -14) scale(1.0)" />
+              <use href="#photorealRoseCluster" transform="translate(24, 10) scale(0.95)" />
+            </g>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 7: FOOTER (PHOTOREALISTIC GARDEN TERRACE ROSE ARCHWAY BASE)   -->
+    <!-- ===================================================================== -->
+    <footer class="relative pt-2 pb-0 overflow-hidden">
+      <div class="relative w-full h-[230px] sm:h-[250px] overflow-hidden">
+        <!-- Seamless Photorealistic Garden Terrace Rose Archway Photograph -->
+        <img
+          src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=85"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1200&q=85';"
+          alt="Photorealistic garden terrace rose archway footer"
+          class="w-full h-full object-cover object-bottom"
+        />
+
+        <!-- Soft Parchment Top Fade & Lightened Center Veil for Crisp Monogram Legibility -->
+        <div
+          class="absolute inset-0 pointer-events-none"
+          style="background: linear-gradient(180deg, #F5F2EB 0%, rgba(245,242,235,0.78) 28%, rgba(245,242,235,0.68) 65%, rgba(245,242,235,0.45) 100%);"
+        ></div>
+
+        <!-- Framing Left & Right Realistic Rose Clusters -->
+        <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 480 240" preserveAspectRatio="none" fill="none">
+          <use href="#photorealRoseCluster" transform="translate(38, 68) scale(1.2)" />
+          <use href="#photorealRoseCluster" transform="translate(28, 128) scale(1.3)" />
+          <use href="#photorealRoseCluster" transform="translate(42, 188) scale(1.2)" />
+          <use href="#photorealRoseCluster" transform="translate(442, 68) scale(1.2)" />
+          <use href="#photorealRoseCluster" transform="translate(452, 128) scale(1.3)" />
+          <use href="#photorealRoseCluster" transform="translate(438, 188) scale(1.2)" />
+        </svg>
+
+        <!-- Overlaid Centered Couple Monogram & Date -->
+        <div class="absolute inset-0 flex flex-col items-center justify-center pt-3 px-4 text-center pointer-events-none">
+          <p class="font-script text-[38px] sm:text-[44px] text-inkPrimary drop-shadow-[0_2px_10px_rgba(255,255,255,0.98)] leading-none">
+            Rachael <span class="font-serif italic text-[19px] align-middle">&amp;</span> Rubise
+          </p>
+          <p class="font-sans text-[8px] sm:text-[8.5px] tracking-[0.32em] uppercase text-inkPrimary/90 font-medium mt-2 drop-shadow-[0_1px_6px_rgba(255,255,255,0.98)]">
+            FEBRUARY 13, 2027
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Toast Notification Pill -->
+  <div
+    id="toastBanner"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-navyDeep text-white px-5 py-2.5 rounded-full shadow-xl font-sans text-[10px] tracking-[0.16em] uppercase flex items-center gap-2 opacity-0 pointer-events-none transition-all duration-300 translate-y-2"
+  >
+    <svg class="w-3.5 h-3.5 text-[#DFAEB4]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <span id="toastText">Copied to clipboard</span>
+  </div>
+
+  <!-- Interactive & Looping Video-Style Motion Scripts -->
+  <script>
+    (function () {
+      // 1. CINEMATIC HERO LOOPING MOTION ENGINE (Water Ripples, Drifting Rose Petals & Fluttering Butterflies)
+      const canvas = document.getElementById('heroMotionCanvas');
+      const ctx = canvas ? canvas.getContext('2d') : null;
+
+      // Optional direct <video> source hook: pass ?videoUrl=... or set window.HERO_VIDEO_URL
+      const customVideoUrl = window.HERO_VIDEO_URL || new URLSearchParams(window.location.search).get('videoUrl');
+      if (customVideoUrl) {
+        const videoEl = document.getElementById('heroLoopVideo');
+        const photoEl = document.getElementById('heroScenicPhoto');
+        if (videoEl) {
+          videoEl.src = customVideoUrl;
+          videoEl.classList.remove('hidden');
+          videoEl.play().catch(() => {});
+          if (photoEl) photoEl.classList.add('opacity-0');
+        }
+      }
+
+      if (canvas && ctx) {
+        let width = 0;
+        let height = 0;
+        let dpr = 1;
+
+        function resizeCanvas() {
+          const rect = canvas.parentElement.getBoundingClientRect();
+          dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = rect.width;
+          height = rect.height;
+          canvas.width = Math.floor(width * dpr);
+          canvas.height = Math.floor(height * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        // Create soft drifting rose petals
+        const petals = Array.from({ length: 18 }, (_, i) => ({
+          x: Math.random() * 480,
+          y: Math.random() * 680,
+          rx: 3.2 + Math.random() * 2.6,
+          ry: 1.8 + Math.random() * 1.6,
+          speedY: 0.25 + Math.random() * 0.35,
+          driftAmp: 12 + Math.random() * 18,
+          driftFreq: 0.008 + Math.random() * 0.008,
+          phase: (i * Math.PI) / 4,
+          rot: Math.random() * Math.PI * 2,
+          rotSpeed: (Math.random() - 0.5) * 0.025,
+          color: i % 3 === 0 ? 'rgba(247, 232, 235, 0.78)' : i % 3 === 1 ? 'rgba(232, 182, 190, 0.72)' : 'rgba(255, 250, 245, 0.75)'
+        }));
+
+        // Create delicate floating garden butterflies
+        const butterflies = [
+          { baseX: 0.26, baseY: 0.38, ampX: 38, ampY: 22, speed: 0.0011, phase: 0.4, scale: 0.85 },
+          { baseX: 0.74, baseY: 0.46, ampX: 32, ampY: 26, speed: 0.0009, phase: 2.3, scale: 0.75 }
+        ];
+
+        // Shimmering lake water light glints across the middle-lower lake horizon
+        const glints = Array.from({ length: 22 }, (_, i) => ({
+          xNorm: 0.28 + ((i * 37) % 44) / 100,
+          yNorm: 0.54 + ((i * 19) % 16) / 100,
+          w: 14 + (i % 5) * 6,
+          phase: i * 0.7
+        }));
+
+        function renderHeroLoop(time) {
+          const activeCtx = canvas.getContext('2d');
+          if (!activeCtx) return;
+
+          activeCtx.clearRect(0, 0, width, height);
+
+          // 1) Shimmering lake reflections
+          glints.forEach((g) => {
+            const alpha = (Math.sin(time * 0.0022 + g.phase) + 1) * 0.16;
+            const gx = g.xNorm * width + Math.sin(time * 0.001 + g.phase) * 5;
+            const gy = g.yNorm * height;
+            const grad = activeCtx.createLinearGradient(gx - g.w, gy, gx + g.w, gy);
+            grad.addColorStop(0, 'rgba(255, 255, 255, 0)');
+            grad.addColorStop(0.5, `rgba(255, 253, 248, ${alpha.toFixed(3)})`);
+            grad.addColorStop(1, 'rgba(255, 255, 255, 0)');
+            activeCtx.fillStyle = grad;
+            activeCtx.fillRect(gx - g.w, gy, g.w * 2, 1.6);
+          });
+
+          // 2) Drifting blush & ivory rose petals
+          petals.forEach((p) => {
+            p.y += p.speedY;
+            p.rot += p.rotSpeed;
+            if (p.y > height + 15) {
+              p.y = -12;
+              p.x = Math.random() * width;
+            }
+            const swayX = p.x + Math.sin(p.y * p.driftFreq + p.phase) * p.driftAmp;
+
+            activeCtx.save();
+            activeCtx.translate(swayX, p.y);
+            activeCtx.rotate(p.rot);
+            activeCtx.fillStyle = p.color;
+            activeCtx.beginPath();
+            activeCtx.ellipse(0, 0, p.rx, p.ry, 0, 0, Math.PI * 2);
+            activeCtx.fill();
+            activeCtx.restore();
+          });
+
+          // 3) Fluttering sunlit garden butterflies
+          butterflies.forEach((b) => {
+            const bx = b.baseX * width + Math.sin(time * b.speed + b.phase) * b.ampX;
+            const by = b.baseY * height + Math.cos(time * b.speed * 1.3 + b.phase) * b.ampY;
+            const wingFlap = Math.abs(Math.sin(time * 0.014 + b.phase));
+
+            activeCtx.save();
+            activeCtx.translate(bx, by);
+            activeCtx.scale(b.scale, b.scale);
+            activeCtx.fillStyle = 'rgba(249, 244, 238, 0.85)';
+            activeCtx.strokeStyle = 'rgba(140, 122, 114, 0.45)';
+            activeCtx.lineWidth = 0.6;
+
+            // Left & Right Wings
+            activeCtx.beginPath();
+            activeCtx.ellipse(-3.5 * wingFlap, -1.5, 4.5 * Math.max(0.25, wingFlap), 3, -0.35, 0, Math.PI * 2);
+            activeCtx.fill();
+            activeCtx.stroke();
+
+            activeCtx.beginPath();
+            activeCtx.ellipse(3.5 * wingFlap, -1.5, 4.5 * Math.max(0.25, wingFlap), 3, 0.35, 0, Math.PI * 2);
+            activeCtx.fill();
+            activeCtx.stroke();
+
+            activeCtx.restore();
+          });
+
+          requestAnimationFrame(renderHeroLoop);
+        }
+
+        requestAnimationFrame(renderHeroLoop);
+      }
+
+      // 2. LIVE COUNTDOWN TIMER TO FEBRUARY 13, 2027
+      const weddingDate = new Date('2027-02-13T10:00:00+01:00').getTime();
+      const daysEl = document.getElementById('cd-days');
+      const hoursEl = document.getElementById('cd-hours');
+      const minutesEl = document.getElementById('cd-minutes');
+      const secondsEl = document.getElementById('cd-seconds');
+
+      function padZero(num) {
+        return String(Math.max(0, num)).padStart(2, '0');
+      }
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = weddingDate - now;
+
+        if (diff <= 0) {
+          daysEl.textContent = '00';
+          hoursEl.textContent = '00';
+          minutesEl.textContent = '00';
+          secondsEl.textContent = '00';
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((diff / 1000 / 60) % 60);
+        const seconds = Math.floor((diff / 1000) % 60);
+
+        daysEl.textContent = padZero(days);
+        hoursEl.textContent = padZero(hours);
+        minutesEl.textContent = padZero(minutes);
+        secondsEl.textContent = padZero(seconds);
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // 3. TOAST HELPER
+      const toastBanner = document.getElementById('toastBanner');
+      const toastText = document.getElementById('toastText');
+      let toastTimeout;
+
+      function showToast(message) {
+        toastText.textContent = message;
+        toastBanner.classList.remove('opacity-0', 'translate-y-2', 'pointer-events-none');
+        toastBanner.classList.add('opacity-100', 'translate-y-0');
+
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toastBanner.classList.add('opacity-0', 'translate-y-2', 'pointer-events-none');
+          toastBanner.classList.remove('opacity-100', 'translate-y-0');
+        }, 2600);
+      }
+
+      // 4. ADD TO CALENDAR DROPDOWN & .ICS DOWNLOAD
+      const calendarBtn = document.getElementById('calendarBtn');
+      const calendarMenu = document.getElementById('calendarMenu');
+      const downloadIcsBtn = document.getElementById('downloadIcsBtn');
+
+      calendarBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        calendarMenu.classList.toggle('hidden');
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!calendarMenu.contains(e.target) && e.target !== calendarBtn) {
+          calendarMenu.classList.add('hidden');
+        }
+      });
+
+      downloadIcsBtn.addEventListener('click', () => {
+        const icsContent = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Rachael & Rubise Wedding//EN',
+          'BEGIN:VEVENT',
+          'UID:rachael-rubise-20270213@wedding',
+          'DTSTAMP:20261216T120000Z',
+          'DTSTART:20270213T090000Z',
+          'DTEND:20270213T170000Z',
+          'SUMMARY:Rachael & Rubise Wedding',
+          'DESCRIPTION:Save the Date! Join us as we celebrate the wedding of Rachael & Rubise in Ekiti State.',
+          'LOCATION:Ekiti State, Nigeria',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+
+        const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.setAttribute('download', 'Rachael-and-Rubise-Wedding.ics');
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        URL.revokeObjectURL(url);
+
+        calendarMenu.classList.add('hidden');
+        showToast('Wedding calendar invite downloaded');
+      });
+
+      // 5. COPY BANK DETAILS TO CLIPBOARD
+      document.querySelectorAll('.copy-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-copy-target');
+          const targetEl = document.getElementById(targetId);
+          if (!targetEl) return;
+
+          const textToCopy = targetEl.textContent.trim();
+          const tempInput = document.createElement('textarea');
+          tempInput.value = textToCopy;
+          tempInput.style.position = 'fixed';
+          tempInput.style.opacity = '0';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+
+          try {
+            document.execCommand('copy');
+            showToast(`Copied: ${textToCopy}`);
+          } catch (err) {
+            showToast('Unable to copy automatically');
+          } finally {
+            document.body.removeChild(tempInput);
+          }
+        });
+      });
+
+      // 6. EXPANDABLE "OTHER GIFT IDEAS" ACCORDION
+      const giftIdeasToggle = document.getElementById('giftIdeasToggle');
+      const giftIdeasPanel = document.getElementById('giftIdeasPanel');
+      const giftIdeasChevron = document.getElementById('giftIdeasChevron');
+
+      giftIdeasToggle.addEventListener('click', () => {
+        const isOpen = giftIdeasPanel.classList.toggle('open');
+        giftIdeasToggle.setAttribute('aria-expanded', String(isOpen));
+        giftIdeasChevron.style.transform = isOpen ? 'rotate(180deg)' : 'rotate(0deg)';
+      });
+
+      // 7. INTERACTIVE RSVP FORM SUBMISSION & LOCAL STORAGE
+      const rsvpForm = document.getElementById('rsvpForm');
+      const rsvpSuccess = document.getElementById('rsvpSuccess');
+      const rsvpSuccessText = document.getElementById('rsvpSuccessText');
+      const guestNameInput = document.getElementById('guestName');
+      const nameError = document.getElementById('nameError');
+      const resetRsvpBtn = document.getElementById('resetRsvpBtn');
+
+      rsvpForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameVal = guestNameInput.value.trim();
+
+        if (!nameVal) {
+          nameError.classList.remove('hidden');
+          guestNameInput.focus();
+          return;
+        }
+        nameError.classList.add('hidden');
+
+        const attendingVal = rsvpForm.querySelector('input[name="attending"]:checked')?.value || 'yes';
+        const messageVal = document.getElementById('guestMessage').value.trim();
+
+        try {
+          localStorage.setItem(
+            'rachael_rubise_rsvp',
+            JSON.stringify({ name: nameVal, attending: attendingVal, message: messageVal, submittedAt: new Date().toISOString() })
+          );
+        } catch (err) {
+          // Ignore storage quota errors in restricted frames
+        }
+
+        if (attendingVal === 'yes') {
+          rsvpSuccessText.textContent = `Thank you, ${nameVal}! Your attendance is confirmed. We can't wait to celebrate with you on February 13, 2027.`;
+        } else {
+          rsvpSuccessText.textContent = `Thank you for letting us know, ${nameVal}. You will be dearly missed on our special day!`;
+        }
+
+        rsvpForm.classList.add('hidden');
+        rsvpSuccess.classList.remove('hidden');
+        showToast('RSVP response sent');
+      });
+
+      guestNameInput.addEventListener('input', () => {
+        if (guestNameInput.value.trim()) {
+          nameError.classList.add('hidden');
+        }
+      });
+
+      resetRsvpBtn.addEventListener('click', () => {
+        rsvpSuccess.classList.add('hidden');
+        rsvpForm.classList.remove('hidden');
+      });
+    })();
+  </script>
+</body>
+</html>
